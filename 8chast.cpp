@@ -12,7 +12,6 @@ int schitaem_chasy(int minuti, int tablica[25][2]) {
     }
     return chasy;
 }
-
 // вторая функция - считает стоимость по часам
 int schitaem_cenu(int chasy) {
     int cena = chasy * 80;
